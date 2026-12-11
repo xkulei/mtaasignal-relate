@@ -1,0 +1,302 @@
+{
+  "format_version": 9,
+  "next_node_id": 12,
+  "next_rel_id": 10,
+  "checkpoint_lsn": 21,
+  "commit_ts": 53,
+  "node_parts": [
+    {
+      "path": "nodes/0-262144-00d6659a00d781fdba7b0d2c178f88f9.parquet",
+      "id_lo": 0,
+      "id_hi": 262144,
+      "rows": 12,
+      "bytes": 13807
+    }
+  ],
+  "rel_parts": [
+    {
+      "path": "relationships/0-262144-24c16e1a405a538586b38902736e6503.parquet",
+      "id_lo": 0,
+      "id_hi": 262144,
+      "rows": 10,
+      "bytes": 1483
+    }
+  ],
+  "bytes_per_node": 1120.8873229879264,
+  "bytes_per_rel": 154.6046780461796,
+  "codec": "parquet",
+  "indexes": [
+    {
+      "name": "action_id",
+      "label": "Action",
+      "property": "id#RANGE#action_id"
+    },
+    {
+      "name": "evidence_public_id",
+      "label": "Evidence",
+      "property": "publicId#RANGE#evidence_public_id"
+    },
+    {
+      "name": "facility_id",
+      "label": "Facility",
+      "property": "id#RANGE#facility_id"
+    },
+    {
+      "name": "hazard_id",
+      "label": "Hazard",
+      "property": "id#RANGE#hazard_id"
+    },
+    {
+      "name": "place_id",
+      "label": "Place",
+      "property": "id#RANGE#place_id"
+    },
+    {
+      "name": "report_description",
+      "label": "Report",
+      "property": "description#FULLTEXT#report_description"
+    },
+    {
+      "name": "report_embedding",
+      "label": "Report",
+      "property": "embedding#VECTOR#report_embedding"
+    },
+    {
+      "name": "report_id",
+      "label": "Report",
+      "property": "id#RANGE#report_id"
+    }
+  ],
+  "constraints": [
+    {
+      "name": "action_id",
+      "relationship": false,
+      "label": "Action",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "evidence_public_id",
+      "relationship": false,
+      "label": "Evidence",
+      "properties": [
+        "publicId"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "facility_id",
+      "relationship": false,
+      "label": "Facility",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "hazard_id",
+      "relationship": false,
+      "label": "Hazard",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "place_id",
+      "relationship": false,
+      "label": "Place",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "report_id",
+      "relationship": false,
+      "label": "Report",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    }
+  ],
+  "theater": {
+    "databases": {
+      "neo4j": [
+        25,
+        false
+      ],
+      "system": [
+        25,
+        false
+      ],
+      "system_ontologies": [
+        25,
+        false
+      ]
+    },
+    "index_details": {
+      "action_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Action"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "evidence_public_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Evidence"
+        ],
+        "properties": [
+          "publicId"
+        ],
+        "with_properties": []
+      },
+      "facility_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Facility"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "hazard_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Hazard"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "place_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Place"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "report_description": {
+        "kind": "Fulltext",
+        "relationship": false,
+        "labels": [
+          "Report"
+        ],
+        "properties": [
+          "description"
+        ],
+        "with_properties": []
+      },
+      "report_embedding": {
+        "kind": "Vector",
+        "relationship": false,
+        "labels": [
+          "Report"
+        ],
+        "properties": [
+          "embedding"
+        ],
+        "with_properties": []
+      },
+      "report_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Report"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      }
+    },
+    "index_options": {
+      "action_id": {},
+      "evidence_public_id": {},
+      "facility_id": {},
+      "hazard_id": {},
+      "place_id": {},
+      "report_description": {
+        "indexConfig": {
+          "t": "map",
+          "v": {
+            "fulltext.analyzer": {
+              "t": "string",
+              "v": "standard-no-stop-words"
+            },
+            "fulltext.eventually_consistent": {
+              "t": "bool",
+              "v": false
+            }
+          }
+        }
+      },
+      "report_embedding": {
+        "indexConfig": {
+          "t": "map",
+          "v": {
+            "vector.default_search_expansion_factor": {
+              "t": "float",
+              "v": 3.0
+            },
+            "vector.dimensions": {
+              "t": "int",
+              "v": 384
+            },
+            "vector.hnsw.ef_construction": {
+              "t": "int",
+              "v": 100
+            },
+            "vector.hnsw.m": {
+              "t": "int",
+              "v": 16
+            },
+            "vector.quantization.type": {
+              "t": "string",
+              "v": "BINARY"
+            },
+            "vector.similarity_function": {
+              "t": "string",
+              "v": "COSINE"
+            }
+          }
+        }
+      },
+      "report_id": {}
+    },
+    "graph_types": {},
+    "current_graph_type": {
+      "node_types": [],
+      "edge_types": [],
+      "constraints": [],
+      "drop_constraint_names": []
+    },
+    "derived_constraints": {}
+  },
+  "query_engine": "in-memory",
+  "write_engine": "local"
+}

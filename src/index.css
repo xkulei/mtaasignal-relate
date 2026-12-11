@@ -1,0 +1,3 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+:root{font-family:"IBM Plex Mono","DM Mono",monospace;color:#f0eee8;background:#10100f;font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;font-weight:400;font-optical-sizing:auto}*{box-sizing:border-box}html{min-width:320px;scroll-behavior:smooth;scroll-padding-top:18px}body{margin:0;min-width:320px;min-height:100vh}button,input,select,textarea{font:inherit}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #fa3f1d;outline-offset:3px}::selection{background:#fa3f1d;color:#10100f}
